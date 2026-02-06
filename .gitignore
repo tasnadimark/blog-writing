@@ -1,0 +1,6 @@
+# Data and working files (not needed for the hosted site)
+*.json
+*.csv
+*.txt
+*.md
+!README.md
